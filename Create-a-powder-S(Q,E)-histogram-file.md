@@ -1,5 +1,5 @@
 A powder S(Q,E) histogram file could be use in MCViNE simulations as a kernel.
-It can be created from numpy arrays of Q axis, E axis, and intensity array.
+It can be created from numpy arrays of Q axis, E axis, and intensity and squared-errorbar array.
 Here is an example:
 
 ```
